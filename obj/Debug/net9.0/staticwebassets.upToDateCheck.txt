@@ -1,0 +1,6 @@
+wwwroot\images\kafe1.jpg
+wwwroot\images\kahve2.jpg
+wwwroot\images\kahve3.jpg
+wwwroot\images\kahve4.jpg
+wwwroot\images\kahve5.jpg
+wwwroot\images\kahve6.jpg

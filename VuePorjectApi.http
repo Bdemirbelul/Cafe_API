@@ -1,0 +1,6 @@
+@VuePorjectApi_HostAddress = http://localhost:5148
+
+GET {{VuePorjectApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
